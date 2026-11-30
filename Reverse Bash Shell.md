@@ -4,7 +4,7 @@ Use this bash reverse shell in CTFs or authorized ethical hacking engagements on
 
 ## Method 1: Command/OS Injection via Web App
 <details>
-<summary>Click to expand</summary>
+<summary>View Full Steps</summary>
 
 ## Usage
 Run the below command on your local box (assuming Linux) and fill in your local IP (tun0) and port:
@@ -40,7 +40,7 @@ python3 -c 'import pty; pty.spawn("/bin/bash")'
 
 ## Method 2: Privilege Escalation with Established User Session
 <details>
-<summary>Click to expand</summary>
+<summary>View Full Steps</summary>
 
 ## Usage
 Copy the bash code block below into a new file and save it.

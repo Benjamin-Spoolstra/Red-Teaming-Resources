@@ -2,7 +2,9 @@
 
 Use this bash reverse shell in CTFs or authorized ethical hacking engagements only.
 
+<details>
 ## Method 1: Command/OS Injection via Web App
+<summary>Click to expand</summary>
 
 ## Usage
 Run the below command on your local box (assuming Linux) and fill in your local IP (tun0) and port:
@@ -34,8 +36,11 @@ If you want to upgrade to a full bash shell and the system has python installed 
 python3 -c 'import pty; pty.spawn("/bin/bash")'
 
 ```
+</details>
 
+<details>
 ## Method 2: Privilege Escalation with Established User Session
+<summary>Click to expand</summary>
 
 ## Usage
 Copy the bash code block below into a new file and save it.
@@ -69,5 +74,6 @@ If you want to upgrade to a full bash shell and the system has python installed 
 ```bash
 python3 -c 'import pty; pty.spawn("/bin/bash")'
 ```
+</details>
 
 This covers both common CTF methods of using reverse bash shells.

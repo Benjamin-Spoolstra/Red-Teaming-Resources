@@ -60,7 +60,7 @@ Make sure to match the name of the file to the expected name in the abused privi
 nc -lvnp PORT
 ```
 
-3. Start a python listener on any available port.
+3. Start a Python HTTP server on any available port.
 ```bash
 python3 -m http.server PORT
 ```

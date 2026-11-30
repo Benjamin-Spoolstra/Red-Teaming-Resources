@@ -2,8 +2,8 @@
 
 Use this bash reverse shell in CTFs or authorized ethical hacking engagements only.
 
-<details>
 ## Method 1: Command/OS Injection via Web App
+<details>
 <summary>Click to expand</summary>
 
 ## Usage
@@ -38,8 +38,8 @@ python3 -c 'import pty; pty.spawn("/bin/bash")'
 ```
 </details>
 
-<details>
 ## Method 2: Privilege Escalation with Established User Session
+<details>
 <summary>Click to expand</summary>
 
 ## Usage

